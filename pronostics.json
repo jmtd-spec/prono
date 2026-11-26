@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T20:22:48.798960+00:00",
+  "generated_at": "2026-11-26T19:59:24.544841+00:00",
   "products": {
     "single": [
       {
@@ -8,28 +8,28 @@
         "date": "2026-11-27T20:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
+        "bookmaker": "Marathon Bet",
         "odds": "1.81",
         "confidence": "78%"
       },
       {
-        "home": "Stoke City",
-        "away": "Millwall",
-        "date": "2026-11-25T20:00:00Z",
-        "pick": "Under 3.25",
+        "home": "Manchester United",
+        "away": "Brentford",
+        "date": "2026-11-28T15:00:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.79",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.89",
         "confidence": "78%"
       },
       {
-        "home": "Southampton",
-        "away": "Middlesbrough",
-        "date": "2026-11-27T20:00:00Z",
-        "pick": "Over 3.0",
+        "home": "Leeds United",
+        "away": "Coventry City",
+        "date": "2026-11-28T15:00:00Z",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.83",
+        "bookmaker": "1xBet",
+        "odds": "1.75",
         "confidence": "78%"
       }
     ],
@@ -40,57 +40,57 @@
         "date": "2026-11-27T20:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
+        "bookmaker": "Marathon Bet",
         "odds": "1.81",
         "confidence": "78%"
       },
       {
-        "home": "Stoke City",
-        "away": "Millwall",
-        "date": "2026-11-25T20:00:00Z",
-        "pick": "Under 3.25",
+        "home": "Manchester United",
+        "away": "Brentford",
+        "date": "2026-11-28T15:00:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.79",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.89",
+        "confidence": "78%"
+      },
+      {
+        "home": "Leeds United",
+        "away": "Coventry City",
+        "date": "2026-11-28T15:00:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "1xBet",
+        "odds": "1.75",
+        "confidence": "78%"
+      },
+      {
+        "home": "Ipswich Town",
+        "away": "Aston Villa",
+        "date": "2026-11-28T17:30:00Z",
+        "pick": "Aston Villa",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.83",
         "confidence": "78%"
       },
       {
         "home": "Southampton",
         "away": "Middlesbrough",
         "date": "2026-11-27T20:00:00Z",
-        "pick": "Over 3.0",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.83",
+        "odds": "1.84",
         "confidence": "78%"
       },
       {
-        "home": "Levante",
-        "away": "Real Racing Club de Santander",
-        "date": "2026-11-27T20:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.76",
-        "confidence": "78%"
-      },
-      {
-        "home": "Werder Bremen",
-        "away": "Borussia Monchengladbach",
-        "date": "2026-11-27T19:30:00Z",
-        "pick": "Werder Bremen",
+        "home": "Blackburn Rovers",
+        "away": "Charlton Athletic",
+        "date": "2026-11-28T12:30:00Z",
+        "pick": "Blackburn Rovers",
         "market": "Match Winner",
-        "bookmaker": "Betfair",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Venezia",
-        "away": "Bologna",
-        "date": "2026-11-27T19:45:00Z",
-        "pick": "Under 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "PMU (FR)",
         "odds": "1.80",
         "confidence": "78%"
       }
@@ -102,28 +102,28 @@
         "date": "2026-11-27T20:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
+        "bookmaker": "Marathon Bet",
         "odds": "1.81",
         "confidence": "78%"
       },
       {
-        "home": "Stoke City",
-        "away": "Millwall",
-        "date": "2026-11-25T20:00:00Z",
-        "pick": "Under 3.25",
+        "home": "Manchester United",
+        "away": "Brentford",
+        "date": "2026-11-28T15:00:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.79",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.89",
         "confidence": "78%"
       },
       {
-        "home": "Southampton",
-        "away": "Middlesbrough",
-        "date": "2026-11-27T20:00:00Z",
-        "pick": "Over 3.0",
+        "home": "Leeds United",
+        "away": "Coventry City",
+        "date": "2026-11-28T15:00:00Z",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.83",
+        "bookmaker": "1xBet",
+        "odds": "1.75",
         "confidence": "78%"
       }
     ]
