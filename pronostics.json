@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T19:59:24.544841+00:00",
+  "generated_at": "2026-11-27T19:48:33.630583+00:00",
   "products": {
     "single": [
       {
@@ -8,18 +8,18 @@
         "date": "2026-11-27T20:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Marathon Bet",
-        "odds": "1.81",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.79",
         "confidence": "78%"
       },
       {
         "home": "Manchester United",
         "away": "Brentford",
         "date": "2026-11-28T15:00:00Z",
-        "pick": "Under 3.0",
+        "pick": "Over 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.89",
+        "odds": "1.88",
         "confidence": "78%"
       },
       {
@@ -28,8 +28,8 @@
         "date": "2026-11-28T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.75",
+        "bookmaker": "Matchbook",
+        "odds": "1.76",
         "confidence": "78%"
       }
     ],
@@ -40,18 +40,18 @@
         "date": "2026-11-27T20:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Marathon Bet",
-        "odds": "1.81",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.79",
         "confidence": "78%"
       },
       {
         "home": "Manchester United",
         "away": "Brentford",
         "date": "2026-11-28T15:00:00Z",
-        "pick": "Under 3.0",
+        "pick": "Over 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.89",
+        "odds": "1.88",
         "confidence": "78%"
       },
       {
@@ -60,8 +60,8 @@
         "date": "2026-11-28T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.75",
+        "bookmaker": "Matchbook",
+        "odds": "1.76",
         "confidence": "78%"
       },
       {
@@ -70,27 +70,27 @@
         "date": "2026-11-28T17:30:00Z",
         "pick": "Aston Villa",
         "market": "Match Winner",
-        "bookmaker": "Unibet (FR)",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Southampton",
-        "away": "Middlesbrough",
-        "date": "2026-11-27T20:00:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.84",
-        "confidence": "78%"
-      },
-      {
-        "home": "Blackburn Rovers",
-        "away": "Charlton Athletic",
-        "date": "2026-11-28T12:30:00Z",
-        "pick": "Blackburn Rovers",
-        "market": "Match Winner",
         "bookmaker": "PMU (FR)",
+        "odds": "1.85",
+        "confidence": "78%"
+      },
+      {
+        "home": "Everton",
+        "away": "Liverpool",
+        "date": "2026-11-29T12:00:00Z",
+        "pick": "Liverpool",
+        "market": "Match Winner",
+        "bookmaker": "1xBet",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Fulham",
+        "away": "Bournemouth",
+        "date": "2026-11-29T14:05:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Marathon Bet",
         "odds": "1.80",
         "confidence": "78%"
       }
@@ -102,18 +102,18 @@
         "date": "2026-11-27T20:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Marathon Bet",
-        "odds": "1.81",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.79",
         "confidence": "78%"
       },
       {
         "home": "Manchester United",
         "away": "Brentford",
         "date": "2026-11-28T15:00:00Z",
-        "pick": "Under 3.0",
+        "pick": "Over 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.89",
+        "odds": "1.88",
         "confidence": "78%"
       },
       {
@@ -122,8 +122,8 @@
         "date": "2026-11-28T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.75",
+        "bookmaker": "Matchbook",
+        "odds": "1.76",
         "confidence": "78%"
       }
     ]
