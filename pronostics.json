@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-11-30T23:55:42.731713+00:00",
+  "generated_at": "2026-12-02T08:30:11.618003+00:00",
   "products": {
-    "single": [],
-    "premium": [],
-    "vip": []
+    "single": [
+      {
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Under 3.25",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Hull City",
+        "away": "Nottingham Forest",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Nottingham Forest",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Manchester City",
+        "away": "Leeds United",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.80",
+        "confidence": "78%"
+      }
+    ],
+    "premium": [
+      {
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Under 3.25",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Hull City",
+        "away": "Nottingham Forest",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Nottingham Forest",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Manchester City",
+        "away": "Leeds United",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Liverpool",
+        "away": "Sunderland",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Over 2.75",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.74",
+        "confidence": "78%"
+      },
+      {
+        "home": "Brentford",
+        "away": "Arsenal",
+        "date": "2026-12-02T20:15:00Z",
+        "pick": "Arsenal",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Aston Villa",
+        "away": "Everton",
+        "date": "2026-12-02T20:15:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Marathon Bet",
+        "odds": "1.80",
+        "confidence": "78%"
+      }
+    ],
+    "vip": [
+      {
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Under 3.25",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Hull City",
+        "away": "Nottingham Forest",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Nottingham Forest",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Manchester City",
+        "away": "Leeds United",
+        "date": "2026-12-02T19:30:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.80",
+        "confidence": "78%"
+      }
+    ]
   },
   "vip_membership": {
     "monthly_unlocks": 12,
