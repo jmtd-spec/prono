@@ -1,129 +1,129 @@
 {
-  "generated_at": "2026-12-04T19:36:33.484052+00:00",
+  "generated_at": "2026-12-05T19:06:36.492089+00:00",
   "products": {
     "single": [
       {
-        "home": "Chelsea",
-        "away": "Liverpool",
-        "date": "2026-12-05T12:30:00Z",
+        "home": "Brentford",
+        "away": "Manchester City",
+        "date": "2026-12-05T20:00:00Z",
         "pick": "Over 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "Pinnacle",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Aston Villa",
-        "away": "Crystal Palace",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetAnything",
         "odds": "1.79",
         "confidence": "78%"
       },
       {
-        "home": "Bournemouth",
-        "away": "Hull City",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Under 3.0",
+        "home": "Everton",
+        "away": "Fulham",
+        "date": "2026-12-06T14:00:00Z",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
+        "bookmaker": "PMU (FR)",
         "odds": "1.79",
+        "confidence": "78%"
+      },
+      {
+        "home": "Newcastle United",
+        "away": "Sunderland",
+        "date": "2026-12-06T14:00:00Z",
+        "pick": "Newcastle United",
+        "market": "Match Winner",
+        "bookmaker": "Betsson",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "premium": [
       {
-        "home": "Chelsea",
-        "away": "Liverpool",
-        "date": "2026-12-05T12:30:00Z",
+        "home": "Brentford",
+        "away": "Manchester City",
+        "date": "2026-12-05T20:00:00Z",
         "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Aston Villa",
-        "away": "Crystal Palace",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetAnything",
-        "odds": "1.79",
-        "confidence": "78%"
-      },
-      {
-        "home": "Bournemouth",
-        "away": "Hull City",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "Pinnacle",
         "odds": "1.79",
         "confidence": "78%"
       },
       {
-        "home": "Manchester United",
-        "away": "Coventry City",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.75",
-        "confidence": "78%"
-      },
-      {
-        "home": "Leeds United",
-        "away": "Ipswich Town",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.75",
-        "confidence": "78%"
-      },
-      {
-        "home": "Nottingham Forest",
-        "away": "Brighton and Hove Albion",
-        "date": "2026-12-05T17:30:00Z",
+        "home": "Everton",
+        "away": "Fulham",
+        "date": "2026-12-06T14:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.79",
+        "confidence": "78%"
+      },
+      {
+        "home": "Newcastle United",
+        "away": "Sunderland",
+        "date": "2026-12-06T14:00:00Z",
+        "pick": "Newcastle United",
+        "market": "Match Winner",
+        "bookmaker": "Betsson",
         "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Tottenham Hotspur",
+        "away": "Arsenal",
+        "date": "2026-12-06T16:30:00Z",
+        "pick": "Arsenal",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Burnley",
+        "away": "Preston North End",
+        "date": "2026-12-06T12:00:00Z",
+        "pick": "Burnley",
+        "market": "h2h_lay",
+        "bookmaker": "Matchbook",
+        "odds": "1.79",
+        "confidence": "78%"
+      },
+      {
+        "home": "Barcelona",
+        "away": "Celta Vigo",
+        "date": "2026-12-05T20:00:00Z",
+        "pick": "Over 3.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.81",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Chelsea",
-        "away": "Liverpool",
-        "date": "2026-12-05T12:30:00Z",
+        "home": "Brentford",
+        "away": "Manchester City",
+        "date": "2026-12-05T20:00:00Z",
         "pick": "Over 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "Pinnacle",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Aston Villa",
-        "away": "Crystal Palace",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetAnything",
         "odds": "1.79",
         "confidence": "78%"
       },
       {
-        "home": "Bournemouth",
-        "away": "Hull City",
-        "date": "2026-12-05T15:00:00Z",
-        "pick": "Under 3.0",
+        "home": "Everton",
+        "away": "Fulham",
+        "date": "2026-12-06T14:00:00Z",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
+        "bookmaker": "PMU (FR)",
         "odds": "1.79",
+        "confidence": "78%"
+      },
+      {
+        "home": "Newcastle United",
+        "away": "Sunderland",
+        "date": "2026-12-06T14:00:00Z",
+        "pick": "Newcastle United",
+        "market": "Match Winner",
+        "bookmaker": "Betsson",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ]
