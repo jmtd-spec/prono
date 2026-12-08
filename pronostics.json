@@ -1,129 +1,129 @@
 {
-  "generated_at": "2026-12-06T19:03:29.550388+00:00",
+  "generated_at": "2026-12-08T00:20:32.814585+00:00",
   "products": {
     "single": [
       {
-        "home": "Atlético Madrid",
-        "away": "Real Betis",
-        "date": "2026-12-06T20:00:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Sevilla",
-        "away": "Málaga",
-        "date": "2026-12-07T20:00:00Z",
+        "home": "Blackburn Rovers",
+        "away": "Norwich City",
+        "date": "2026-12-08T19:45:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Betsson",
-        "odds": "1.81",
+        "bookmaker": "Coolbet",
+        "odds": "1.74",
         "confidence": "78%"
       },
       {
-        "home": "AC Milan",
-        "away": "Parma",
-        "date": "2026-12-06T19:45:00Z",
+        "home": "Swansea City",
+        "away": "Bolton Wanderers",
+        "date": "2026-12-08T19:45:00Z",
         "pick": "Under 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
+        "bookmaker": "Coolbet",
         "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "West Bromwich Albion",
+        "away": "Cardiff City",
+        "date": "2026-12-08T19:45:00Z",
+        "pick": "Under 3.25",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.83",
         "confidence": "78%"
       }
     ],
     "premium": [
       {
-        "home": "Atlético Madrid",
-        "away": "Real Betis",
-        "date": "2026-12-06T20:00:00Z",
+        "home": "Blackburn Rovers",
+        "away": "Norwich City",
+        "date": "2026-12-08T19:45:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.74",
+        "confidence": "78%"
+      },
+      {
+        "home": "Swansea City",
+        "away": "Bolton Wanderers",
+        "date": "2026-12-08T19:45:00Z",
         "pick": "Under 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
+        "bookmaker": "Coolbet",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "West Bromwich Albion",
+        "away": "Cardiff City",
+        "date": "2026-12-08T19:45:00Z",
+        "pick": "Under 3.25",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
         "odds": "1.83",
         "confidence": "78%"
       },
       {
-        "home": "Sevilla",
-        "away": "Málaga",
-        "date": "2026-12-07T20:00:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Betsson",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "AC Milan",
-        "away": "Parma",
-        "date": "2026-12-06T19:45:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
+        "home": "Wrexham AFC",
+        "away": "Charlton Athletic",
+        "date": "2026-12-08T19:45:00Z",
+        "pick": "Wrexham AFC",
+        "market": "Match Winner",
+        "bookmaker": "Betfair",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Venezia",
-        "away": "Sassuolo",
-        "date": "2026-12-07T17:30:00Z",
-        "pick": "Over 2.5",
+        "home": "Millwall",
+        "away": "Sheffield United",
+        "date": "2026-12-08T19:45:00Z",
+        "pick": "Under 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Nordic Bet",
-        "odds": "1.80",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.78",
         "confidence": "78%"
       },
       {
-        "home": "Fiorentina",
-        "away": "Cagliari",
-        "date": "2026-12-07T19:45:00Z",
+        "home": "Queens Park Rangers",
+        "away": "Wolverhampton Wanderers",
+        "date": "2026-12-08T19:45:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Marseille",
-        "away": "Nice",
-        "date": "2026-12-06T19:45:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
+        "bookmaker": "Codere (IT)",
         "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Atlético Madrid",
-        "away": "Real Betis",
-        "date": "2026-12-06T20:00:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Sevilla",
-        "away": "Málaga",
-        "date": "2026-12-07T20:00:00Z",
+        "home": "Blackburn Rovers",
+        "away": "Norwich City",
+        "date": "2026-12-08T19:45:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Betsson",
-        "odds": "1.81",
+        "bookmaker": "Coolbet",
+        "odds": "1.74",
         "confidence": "78%"
       },
       {
-        "home": "AC Milan",
-        "away": "Parma",
-        "date": "2026-12-06T19:45:00Z",
+        "home": "Swansea City",
+        "away": "Bolton Wanderers",
+        "date": "2026-12-08T19:45:00Z",
         "pick": "Under 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
+        "bookmaker": "Coolbet",
         "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "West Bromwich Albion",
+        "away": "Cardiff City",
+        "date": "2026-12-08T19:45:00Z",
+        "pick": "Under 3.25",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.83",
         "confidence": "78%"
       }
     ]
