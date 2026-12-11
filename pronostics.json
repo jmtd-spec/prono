@@ -1,63 +1,11 @@
 {
-  "generated_at": "2026-12-10T01:17:44.838815+00:00",
+  "generated_at": "2026-12-11T04:10:35.992278+00:00",
   "products": {
     "single": [
       {
-        "home": "Bolton Wanderers",
-        "away": "Wrexham AFC",
-        "date": "2026-12-11T20:00:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Codere (IT)",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Elche CF",
-        "away": "Sevilla",
-        "date": "2026-12-11T20:00:00Z",
-        "pick": "Under 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Unibet (SE)",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Hamburger SV",
-        "away": "FC Schalke 04",
-        "date": "2026-12-11T19:30:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
-        "confidence": "78%"
-      }
-    ],
-    "premium": [
-      {
-        "home": "Bolton Wanderers",
-        "away": "Wrexham AFC",
-        "date": "2026-12-11T20:00:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Codere (IT)",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Elche CF",
-        "away": "Sevilla",
-        "date": "2026-12-11T20:00:00Z",
-        "pick": "Under 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Unibet (SE)",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Hamburger SV",
-        "away": "FC Schalke 04",
-        "date": "2026-12-11T19:30:00Z",
+        "home": "Fulham",
+        "away": "Brentford",
+        "date": "2026-12-12T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
         "bookmaker": "1xBet",
@@ -65,65 +13,117 @@
         "confidence": "78%"
       },
       {
-        "home": "Udinese",
-        "away": "Frosinone",
-        "date": "2026-12-11T19:45:00Z",
-        "pick": "Over 3.0",
+        "home": "Ipswich Town",
+        "away": "Newcastle United",
+        "date": "2026-12-12T15:00:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "Pinnacle",
         "odds": "1.81",
         "confidence": "78%"
       },
       {
-        "home": "Auxerre",
-        "away": "Toulouse",
-        "date": "2026-12-11T19:45:00Z",
-        "pick": "Toulouse",
+        "home": "Liverpool",
+        "away": "Leeds United",
+        "date": "2026-12-12T15:00:00Z",
+        "pick": "Liverpool",
         "market": "Match Winner",
-        "bookmaker": "Tipico",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Académico de Viseu",
-        "away": "Arouca",
-        "date": "2026-12-11T20:15:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "PMU (FR)",
+        "bookmaker": "William Hill",
         "odds": "1.80",
         "confidence": "78%"
       }
     ],
-    "vip": [
+    "premium": [
       {
-        "home": "Bolton Wanderers",
-        "away": "Wrexham AFC",
-        "date": "2026-12-11T20:00:00Z",
+        "home": "Fulham",
+        "away": "Brentford",
+        "date": "2026-12-12T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Codere (IT)",
+        "bookmaker": "1xBet",
         "odds": "1.81",
         "confidence": "78%"
       },
       {
-        "home": "Elche CF",
-        "away": "Sevilla",
-        "date": "2026-12-11T20:00:00Z",
-        "pick": "Under 2.5",
+        "home": "Ipswich Town",
+        "away": "Newcastle United",
+        "date": "2026-12-12T15:00:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Liverpool",
+        "away": "Leeds United",
+        "date": "2026-12-12T15:00:00Z",
+        "pick": "Liverpool",
+        "market": "Match Winner",
+        "bookmaker": "William Hill",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Manchester City",
+        "away": "Chelsea",
+        "date": "2026-12-12T17:30:00Z",
+        "pick": "Under 3.5",
         "market": "Goals Over/Under",
         "bookmaker": "Unibet (SE)",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Hamburger SV",
-        "away": "FC Schalke 04",
-        "date": "2026-12-11T19:30:00Z",
+        "home": "Bolton Wanderers",
+        "away": "Wrexham AFC",
+        "date": "2026-12-11T20:00:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Unibet (SE)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Preston North End",
+        "away": "Middlesbrough",
+        "date": "2026-12-12T12:30:00Z",
+        "pick": "Over 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.88",
+        "confidence": "78%"
+      }
+    ],
+    "vip": [
+      {
+        "home": "Fulham",
+        "away": "Brentford",
+        "date": "2026-12-12T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
         "bookmaker": "1xBet",
         "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Ipswich Town",
+        "away": "Newcastle United",
+        "date": "2026-12-12T15:00:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Pinnacle",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Liverpool",
+        "away": "Leeds United",
+        "date": "2026-12-12T15:00:00Z",
+        "pick": "Liverpool",
+        "market": "Match Winner",
+        "bookmaker": "William Hill",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ]
