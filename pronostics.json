@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:10:35.992278+00:00",
+  "generated_at": "2026-12-12T03:57:46.182968+00:00",
   "products": {
     "single": [
       {
@@ -8,28 +8,28 @@
         "date": "2026-12-12T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
+        "bookmaker": "Nordic Bet",
+        "odds": "1.80",
         "confidence": "78%"
       },
       {
         "home": "Ipswich Town",
         "away": "Newcastle United",
         "date": "2026-12-12T15:00:00Z",
-        "pick": "Under 3.0",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.81",
+        "bookmaker": "Coolbet",
+        "odds": "1.77",
         "confidence": "78%"
       },
       {
         "home": "Liverpool",
         "away": "Leeds United",
         "date": "2026-12-12T15:00:00Z",
-        "pick": "Liverpool",
-        "market": "Match Winner",
-        "bookmaker": "William Hill",
-        "odds": "1.80",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "1xBet",
+        "odds": "1.81",
         "confidence": "78%"
       }
     ],
@@ -40,28 +40,28 @@
         "date": "2026-12-12T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
+        "bookmaker": "Nordic Bet",
+        "odds": "1.80",
         "confidence": "78%"
       },
       {
         "home": "Ipswich Town",
         "away": "Newcastle United",
         "date": "2026-12-12T15:00:00Z",
-        "pick": "Under 3.0",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.81",
+        "bookmaker": "Coolbet",
+        "odds": "1.77",
         "confidence": "78%"
       },
       {
         "home": "Liverpool",
         "away": "Leeds United",
         "date": "2026-12-12T15:00:00Z",
-        "pick": "Liverpool",
-        "market": "Match Winner",
-        "bookmaker": "William Hill",
-        "odds": "1.80",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "1xBet",
+        "odds": "1.81",
         "confidence": "78%"
       },
       {
@@ -70,28 +70,28 @@
         "date": "2026-12-12T17:30:00Z",
         "pick": "Under 3.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Unibet (SE)",
+        "bookmaker": "1xBet",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Bolton Wanderers",
-        "away": "Wrexham AFC",
-        "date": "2026-12-11T20:00:00Z",
+        "home": "Arsenal",
+        "away": "Bournemouth",
+        "date": "2026-12-13T14:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Unibet (SE)",
+        "bookmaker": "Nordic Bet",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Preston North End",
-        "away": "Middlesbrough",
-        "date": "2026-12-12T12:30:00Z",
-        "pick": "Over 3.0",
+        "home": "Brighton and Hove Albion",
+        "away": "Everton",
+        "date": "2026-12-13T14:00:00Z",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.88",
+        "bookmaker": "1xBet",
+        "odds": "1.79",
         "confidence": "78%"
       }
     ],
@@ -102,28 +102,28 @@
         "date": "2026-12-12T15:00:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
+        "bookmaker": "Nordic Bet",
+        "odds": "1.80",
         "confidence": "78%"
       },
       {
         "home": "Ipswich Town",
         "away": "Newcastle United",
         "date": "2026-12-12T15:00:00Z",
-        "pick": "Under 3.0",
+        "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.81",
+        "bookmaker": "Coolbet",
+        "odds": "1.77",
         "confidence": "78%"
       },
       {
         "home": "Liverpool",
         "away": "Leeds United",
         "date": "2026-12-12T15:00:00Z",
-        "pick": "Liverpool",
-        "market": "Match Winner",
-        "bookmaker": "William Hill",
-        "odds": "1.80",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "1xBet",
+        "odds": "1.81",
         "confidence": "78%"
       }
     ]
