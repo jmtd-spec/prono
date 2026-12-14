@@ -1,129 +1,129 @@
 {
-  "generated_at": "2026-12-13T02:34:03.249140+00:00",
+  "generated_at": "2026-12-14T02:20:46.360718+00:00",
   "products": {
     "single": [
-      {
-        "home": "Arsenal",
-        "away": "Bournemouth",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Nordic Bet",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Brighton and Hove Albion",
-        "away": "Everton",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Brighton and Hove Albion",
-        "market": "Match Winner",
-        "bookmaker": "Coolbet",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Sunderland",
-        "away": "Nottingham Forest",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Over 2.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.79",
-        "confidence": "78%"
-      }
-    ],
-    "premium": [
-      {
-        "home": "Arsenal",
-        "away": "Bournemouth",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Nordic Bet",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Brighton and Hove Albion",
-        "away": "Everton",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Brighton and Hove Albion",
-        "market": "Match Winner",
-        "bookmaker": "Coolbet",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Sunderland",
-        "away": "Nottingham Forest",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Over 2.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.79",
-        "confidence": "78%"
-      },
-      {
-        "home": "Coventry City",
-        "away": "Aston Villa",
-        "date": "2026-12-13T16:30:00Z",
-        "pick": "Aston Villa",
-        "market": "Match Winner",
-        "bookmaker": "Betclic (FR)",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Crystal Palace",
-        "away": "Manchester United",
-        "date": "2026-12-13T19:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Pinnacle",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
       {
         "home": "Hull City",
         "away": "Tottenham Hotspur",
         "date": "2026-12-14T20:00:00Z",
         "pick": "Tottenham Hotspur",
         "market": "Match Winner",
-        "bookmaker": "Marathon Bet",
+        "bookmaker": "Everygame",
         "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Espanyol",
+        "away": "Celta Vigo",
+        "date": "2026-12-14T20:00:00Z",
+        "pick": "Under 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "1xBet",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Atalanta BC",
+        "away": "Genoa",
+        "date": "2026-12-14T17:30:00Z",
+        "pick": "Atalanta BC",
+        "market": "Match Winner",
+        "bookmaker": "888sport",
+        "odds": "1.80",
+        "confidence": "78%"
+      }
+    ],
+    "premium": [
+      {
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "date": "2026-12-14T20:00:00Z",
+        "pick": "Tottenham Hotspur",
+        "market": "Match Winner",
+        "bookmaker": "Everygame",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Espanyol",
+        "away": "Celta Vigo",
+        "date": "2026-12-14T20:00:00Z",
+        "pick": "Under 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "1xBet",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Atalanta BC",
+        "away": "Genoa",
+        "date": "2026-12-14T17:30:00Z",
+        "pick": "Atalanta BC",
+        "market": "Match Winner",
+        "bookmaker": "888sport",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Juventus",
+        "away": "Monza",
+        "date": "2026-12-14T19:45:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "1xBet",
+        "odds": "1.76",
+        "confidence": "78%"
+      },
+      {
+        "home": "Benfica",
+        "away": "Braga",
+        "date": "2026-12-14T20:15:00Z",
+        "pick": "Under 3.25",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.78",
+        "confidence": "78%"
+      },
+      {
+        "home": "Guadalajara",
+        "away": "Cruz Azul",
+        "date": "2026-12-14T02:07:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.79",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Arsenal",
-        "away": "Bournemouth",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Nordic Bet",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Brighton and Hove Albion",
-        "away": "Everton",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Brighton and Hove Albion",
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "date": "2026-12-14T20:00:00Z",
+        "pick": "Tottenham Hotspur",
         "market": "Match Winner",
-        "bookmaker": "Coolbet",
+        "bookmaker": "Everygame",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Sunderland",
-        "away": "Nottingham Forest",
-        "date": "2026-12-13T14:00:00Z",
-        "pick": "Over 2.0",
+        "home": "Espanyol",
+        "away": "Celta Vigo",
+        "date": "2026-12-14T20:00:00Z",
+        "pick": "Under 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.79",
+        "bookmaker": "1xBet",
+        "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Atalanta BC",
+        "away": "Genoa",
+        "date": "2026-12-14T17:30:00Z",
+        "pick": "Atalanta BC",
+        "market": "Match Winner",
+        "bookmaker": "888sport",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ]
