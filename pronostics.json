@@ -1,128 +1,68 @@
 {
-  "generated_at": "2026-12-14T02:20:46.360718+00:00",
+  "generated_at": "2026-12-15T08:18:54.989390+00:00",
   "products": {
     "single": [
       {
-        "home": "Hull City",
-        "away": "Tottenham Hotspur",
-        "date": "2026-12-14T20:00:00Z",
-        "pick": "Tottenham Hotspur",
-        "market": "Match Winner",
-        "bookmaker": "Everygame",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Espanyol",
-        "away": "Celta Vigo",
-        "date": "2026-12-14T20:00:00Z",
-        "pick": "Under 2.5",
+        "home": "Kashima Antlers",
+        "away": "FC Machida Zelvia",
+        "date": "2026-12-16T10:00:00Z",
+        "pick": "Over 2.25",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.82",
         "confidence": "78%"
       },
       {
-        "home": "Atalanta BC",
-        "away": "Genoa",
-        "date": "2026-12-14T17:30:00Z",
-        "pick": "Atalanta BC",
+        "home": "Gamba Osaka",
+        "away": "Kashiwa Reysol",
+        "date": "2026-12-16T10:00:00Z",
+        "pick": "Kashiwa Reysol",
         "market": "Match Winner",
-        "bookmaker": "888sport",
+        "bookmaker": "Unibet (FR)",
         "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "premium": [
       {
-        "home": "Hull City",
-        "away": "Tottenham Hotspur",
-        "date": "2026-12-14T20:00:00Z",
-        "pick": "Tottenham Hotspur",
-        "market": "Match Winner",
-        "bookmaker": "Everygame",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Espanyol",
-        "away": "Celta Vigo",
-        "date": "2026-12-14T20:00:00Z",
-        "pick": "Under 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Atalanta BC",
-        "away": "Genoa",
-        "date": "2026-12-14T17:30:00Z",
-        "pick": "Atalanta BC",
-        "market": "Match Winner",
-        "bookmaker": "888sport",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Juventus",
-        "away": "Monza",
-        "date": "2026-12-14T19:45:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.76",
-        "confidence": "78%"
-      },
-      {
-        "home": "Benfica",
-        "away": "Braga",
-        "date": "2026-12-14T20:15:00Z",
-        "pick": "Under 3.25",
+        "home": "Kashima Antlers",
+        "away": "FC Machida Zelvia",
+        "date": "2026-12-16T10:00:00Z",
+        "pick": "Over 2.25",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.78",
+        "odds": "1.82",
         "confidence": "78%"
       },
       {
-        "home": "Guadalajara",
-        "away": "Cruz Azul",
-        "date": "2026-12-14T02:07:00Z",
-        "pick": "Over 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "LeoVegas (SE)",
-        "odds": "1.79",
+        "home": "Gamba Osaka",
+        "away": "Kashiwa Reysol",
+        "date": "2026-12-16T10:00:00Z",
+        "pick": "Kashiwa Reysol",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Hull City",
-        "away": "Tottenham Hotspur",
-        "date": "2026-12-14T20:00:00Z",
-        "pick": "Tottenham Hotspur",
-        "market": "Match Winner",
-        "bookmaker": "Everygame",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Espanyol",
-        "away": "Celta Vigo",
-        "date": "2026-12-14T20:00:00Z",
-        "pick": "Under 2.5",
+        "home": "Kashima Antlers",
+        "away": "FC Machida Zelvia",
+        "date": "2026-12-16T10:00:00Z",
+        "pick": "Over 2.25",
         "market": "Goals Over/Under",
-        "bookmaker": "1xBet",
-        "odds": "1.81",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.82",
         "confidence": "78%"
       },
       {
-        "home": "Atalanta BC",
-        "away": "Genoa",
-        "date": "2026-12-14T17:30:00Z",
-        "pick": "Atalanta BC",
+        "home": "Gamba Osaka",
+        "away": "Kashiwa Reysol",
+        "date": "2026-12-16T10:00:00Z",
+        "pick": "Kashiwa Reysol",
         "market": "Match Winner",
-        "bookmaker": "888sport",
+        "bookmaker": "Unibet (FR)",
         "odds": "1.80",
         "confidence": "78%"
       }
