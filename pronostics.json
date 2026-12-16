@@ -1,69 +1,129 @@
 {
-  "generated_at": "2026-12-15T08:18:54.989390+00:00",
+  "generated_at": "2026-12-16T04:56:23.891198+00:00",
   "products": {
     "single": [
       {
-        "home": "Kashima Antlers",
-        "away": "FC Machida Zelvia",
-        "date": "2026-12-16T10:00:00Z",
-        "pick": "Over 2.25",
+        "home": "Inter Club d'Escaldes",
+        "away": "AGF Aarhus",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
+        "odds": "1.86",
+        "confidence": "78%"
+      },
+      {
+        "home": "AS Monaco",
+        "away": "Lincoln Red Imps FC",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 4.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
         "odds": "1.82",
         "confidence": "78%"
       },
       {
-        "home": "Gamba Osaka",
-        "away": "Kashiwa Reysol",
-        "date": "2026-12-16T10:00:00Z",
-        "pick": "Kashiwa Reysol",
-        "market": "Match Winner",
-        "bookmaker": "Unibet (FR)",
-        "odds": "1.80",
+        "home": "Ajax",
+        "away": "Getafe",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Over 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.85",
         "confidence": "78%"
       }
     ],
     "premium": [
       {
-        "home": "Kashima Antlers",
-        "away": "FC Machida Zelvia",
-        "date": "2026-12-16T10:00:00Z",
-        "pick": "Over 2.25",
+        "home": "Inter Club d'Escaldes",
+        "away": "AGF Aarhus",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
+        "odds": "1.86",
+        "confidence": "78%"
+      },
+      {
+        "home": "AS Monaco",
+        "away": "Lincoln Red Imps FC",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 4.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
         "odds": "1.82",
         "confidence": "78%"
       },
       {
-        "home": "Gamba Osaka",
-        "away": "Kashiwa Reysol",
-        "date": "2026-12-16T10:00:00Z",
-        "pick": "Kashiwa Reysol",
+        "home": "Ajax",
+        "away": "Getafe",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Over 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.85",
+        "confidence": "78%"
+      },
+      {
+        "home": "Atalanta BC",
+        "away": "Mjällby AIF",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 3.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Unibet (NL)",
+        "odds": "1.82",
+        "confidence": "78%"
+      },
+      {
+        "home": "Panathinaikos FC",
+        "away": "Brighton and Hove Albion",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Brighton and Hove Albion",
         "market": "Match Winner",
-        "bookmaker": "Unibet (FR)",
+        "bookmaker": "888sport",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Universitatea Craiova",
+        "away": "FC Copenhagen",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Unibet (NL)",
         "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Kashima Antlers",
-        "away": "FC Machida Zelvia",
-        "date": "2026-12-16T10:00:00Z",
-        "pick": "Over 2.25",
+        "home": "Inter Club d'Escaldes",
+        "away": "AGF Aarhus",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
+        "odds": "1.86",
+        "confidence": "78%"
+      },
+      {
+        "home": "AS Monaco",
+        "away": "Lincoln Red Imps FC",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Under 4.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
         "odds": "1.82",
         "confidence": "78%"
       },
       {
-        "home": "Gamba Osaka",
-        "away": "Kashiwa Reysol",
-        "date": "2026-12-16T10:00:00Z",
-        "pick": "Kashiwa Reysol",
-        "market": "Match Winner",
-        "bookmaker": "Unibet (FR)",
-        "odds": "1.80",
+        "home": "Ajax",
+        "away": "Getafe",
+        "date": "2026-12-17T20:00:00Z",
+        "pick": "Over 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.85",
         "confidence": "78%"
       }
     ]
