@@ -1,40 +1,90 @@
 {
-  "generated_at": "2026-12-16T04:56:23.891198+00:00",
+  "generated_at": "2026-12-16T20:09:29.589225+00:00",
   "products": {
     "single": [
       {
-        "home": "Inter Club d'Escaldes",
-        "away": "AGF Aarhus",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Under 3.0",
+        "home": "West Bromwich Albion",
+        "away": "Sheffield United",
+        "date": "2026-12-18T20:00:00Z",
+        "pick": "West Bromwich Albion",
+        "market": "Match Winner",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "date": "2026-12-18T19:30:00Z",
+        "pick": "Under 4.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.86",
+        "odds": "1.83",
         "confidence": "78%"
       },
       {
-        "home": "AS Monaco",
-        "away": "Lincoln Red Imps FC",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Under 4.5",
+        "home": "Frosinone",
+        "away": "Lazio",
+        "date": "2026-12-18T17:30:00Z",
+        "pick": "Over 3.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.82",
-        "confidence": "78%"
-      },
-      {
-        "home": "Ajax",
-        "away": "Getafe",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.85",
+        "bookmaker": "Tipico",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "premium": [
       {
+        "home": "West Bromwich Albion",
+        "away": "Sheffield United",
+        "date": "2026-12-18T20:00:00Z",
+        "pick": "West Bromwich Albion",
+        "market": "Match Winner",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "date": "2026-12-18T19:30:00Z",
+        "pick": "Under 4.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.83",
+        "confidence": "78%"
+      },
+      {
+        "home": "Frosinone",
+        "away": "Lazio",
+        "date": "2026-12-18T17:30:00Z",
+        "pick": "Over 3.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Tipico",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Lecce",
+        "away": "Inter Milan",
+        "date": "2026-12-18T19:45:00Z",
+        "pick": "Under 3.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "GTbets",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "SC Telstar",
+        "away": "Willem II",
+        "date": "2026-12-18T19:00:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
         "home": "Inter Club d'Escaldes",
         "away": "AGF Aarhus",
         "date": "2026-12-17T20:00:00Z",
@@ -42,88 +92,38 @@
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
         "odds": "1.86",
-        "confidence": "78%"
-      },
-      {
-        "home": "AS Monaco",
-        "away": "Lincoln Red Imps FC",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Under 4.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.82",
-        "confidence": "78%"
-      },
-      {
-        "home": "Ajax",
-        "away": "Getafe",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.85",
-        "confidence": "78%"
-      },
-      {
-        "home": "Atalanta BC",
-        "away": "Mjällby AIF",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Under 3.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Unibet (NL)",
-        "odds": "1.82",
-        "confidence": "78%"
-      },
-      {
-        "home": "Panathinaikos FC",
-        "away": "Brighton and Hove Albion",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Brighton and Hove Albion",
-        "market": "Match Winner",
-        "bookmaker": "888sport",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Universitatea Craiova",
-        "away": "FC Copenhagen",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Under 2.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Unibet (NL)",
-        "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Inter Club d'Escaldes",
-        "away": "AGF Aarhus",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Under 3.0",
+        "home": "West Bromwich Albion",
+        "away": "Sheffield United",
+        "date": "2026-12-18T20:00:00Z",
+        "pick": "West Bromwich Albion",
+        "market": "Match Winner",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "date": "2026-12-18T19:30:00Z",
+        "pick": "Under 4.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.86",
+        "odds": "1.83",
         "confidence": "78%"
       },
       {
-        "home": "AS Monaco",
-        "away": "Lincoln Red Imps FC",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Under 4.5",
+        "home": "Frosinone",
+        "away": "Lazio",
+        "date": "2026-12-18T17:30:00Z",
+        "pick": "Over 3.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.82",
-        "confidence": "78%"
-      },
-      {
-        "home": "Ajax",
-        "away": "Getafe",
-        "date": "2026-12-17T20:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.85",
+        "bookmaker": "Tipico",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ]
