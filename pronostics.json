@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:05:16.286761+00:00",
+  "generated_at": "2026-12-18T16:37:35.525033+00:00",
   "products": {
     "single": [
       {
@@ -8,8 +8,8 @@
         "date": "2026-12-19T12:30:00Z",
         "pick": "Brentford",
         "market": "Match Winner",
-        "bookmaker": "Winamax (FR)",
-        "odds": "1.84",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.79",
         "confidence": "78%"
       },
       {
@@ -40,8 +40,8 @@
         "date": "2026-12-19T12:30:00Z",
         "pick": "Brentford",
         "market": "Match Winner",
-        "bookmaker": "Winamax (FR)",
-        "odds": "1.84",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.79",
         "confidence": "78%"
       },
       {
@@ -70,28 +70,28 @@
         "date": "2026-12-19T15:00:00Z",
         "pick": "Under 3.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Unibet (SE)",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "West Bromwich Albion",
-        "away": "Sheffield United",
-        "date": "2026-12-18T20:00:00Z",
-        "pick": "West Bromwich Albion",
-        "market": "Match Winner",
         "bookmaker": "Tipico",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Birmingham City",
-        "away": "West Ham United",
-        "date": "2026-12-19T12:30:00Z",
-        "pick": "Over 2.5",
+        "home": "Liverpool",
+        "away": "Tottenham Hotspur",
+        "date": "2026-12-19T17:30:00Z",
+        "pick": "Liverpool",
+        "market": "Match Winner",
+        "bookmaker": "Winamax (DE)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Brighton and Hove Albion",
+        "away": "Ipswich Town",
+        "date": "2026-12-20T14:00:00Z",
+        "pick": "Over 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "Matchbook",
-        "odds": "1.78",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.83",
         "confidence": "78%"
       }
     ],
@@ -102,8 +102,8 @@
         "date": "2026-12-19T12:30:00Z",
         "pick": "Brentford",
         "market": "Match Winner",
-        "bookmaker": "Winamax (FR)",
-        "odds": "1.84",
+        "bookmaker": "PMU (FR)",
+        "odds": "1.79",
         "confidence": "78%"
       },
       {
