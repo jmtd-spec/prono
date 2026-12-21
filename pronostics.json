@@ -1,129 +1,119 @@
 {
-  "generated_at": "2026-12-20T15:57:15.957362+00:00",
+  "generated_at": "2026-12-21T20:03:58.002092+00:00",
   "products": {
     "single": [
-      {
-        "home": "Arsenal",
-        "away": "Manchester United",
-        "date": "2026-12-20T16:30:00Z",
-        "pick": "Under 3.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Marathon Bet",
-        "odds": "1.79",
-        "confidence": "78%"
-      },
       {
         "home": "Chelsea",
         "away": "Aston Villa",
         "date": "2026-12-21T20:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetAnything",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Celta Vigo",
-        "away": "Atlético Madrid",
-        "date": "2026-12-20T15:15:00Z",
-        "pick": "Atlético Madrid",
+        "pick": "Chelsea",
         "market": "Match Winner",
         "bookmaker": "PMU (FR)",
         "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Athletic Bilbao",
+        "away": "Real Betis",
+        "date": "2026-12-21T20:01:00Z",
+        "pick": "Athletic Bilbao",
+        "market": "Match Winner",
+        "bookmaker": "Winamax (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Famalicão",
+        "away": "FC Porto",
+        "date": "2026-12-21T20:45:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.73",
         "confidence": "78%"
       }
     ],
     "premium": [
       {
-        "home": "Arsenal",
-        "away": "Manchester United",
-        "date": "2026-12-20T16:30:00Z",
-        "pick": "Under 3.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Marathon Bet",
-        "odds": "1.79",
-        "confidence": "78%"
-      },
-      {
         "home": "Chelsea",
         "away": "Aston Villa",
         "date": "2026-12-21T20:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetAnything",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Celta Vigo",
-        "away": "Atlético Madrid",
-        "date": "2026-12-20T15:15:00Z",
-        "pick": "Atlético Madrid",
+        "pick": "Chelsea",
         "market": "Match Winner",
         "bookmaker": "PMU (FR)",
         "odds": "1.81",
         "confidence": "78%"
       },
       {
-        "home": "Alavés",
-        "away": "Elche CF",
-        "date": "2026-12-20T17:30:00Z",
-        "pick": "Alavés",
+        "home": "Athletic Bilbao",
+        "away": "Real Betis",
+        "date": "2026-12-21T20:01:00Z",
+        "pick": "Athletic Bilbao",
         "market": "Match Winner",
-        "bookmaker": "Betclic (FR)",
+        "bookmaker": "Winamax (FR)",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Getafe",
-        "away": "Levante",
-        "date": "2026-12-20T17:30:00Z",
-        "pick": "Under 2.5",
+        "home": "Famalicão",
+        "away": "FC Porto",
+        "date": "2026-12-21T20:45:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.73",
+        "confidence": "78%"
+      },
+      {
+        "home": "Braga",
+        "away": "Académico de Viseu",
+        "date": "2026-12-22T18:45:00Z",
+        "pick": "Under 2.75",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.87",
+        "confidence": "78%"
+      },
+      {
+        "home": "Sporting Lisbon",
+        "away": "Estoril",
+        "date": "2026-12-22T20:45:00Z",
+        "pick": "Over 3.5",
         "market": "Goals Over/Under",
         "bookmaker": "Tipico",
         "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Deportivo La Coruña",
-        "away": "Real Madrid",
-        "date": "2026-12-20T20:00:00Z",
-        "pick": "Over 3.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Codere (IT)",
-        "odds": "1.78",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Arsenal",
-        "away": "Manchester United",
-        "date": "2026-12-20T16:30:00Z",
-        "pick": "Under 3.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "Marathon Bet",
-        "odds": "1.79",
-        "confidence": "78%"
-      },
-      {
         "home": "Chelsea",
         "away": "Aston Villa",
         "date": "2026-12-21T20:00:00Z",
-        "pick": "Over 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetAnything",
-        "odds": "1.83",
-        "confidence": "78%"
-      },
-      {
-        "home": "Celta Vigo",
-        "away": "Atlético Madrid",
-        "date": "2026-12-20T15:15:00Z",
-        "pick": "Atlético Madrid",
+        "pick": "Chelsea",
         "market": "Match Winner",
         "bookmaker": "PMU (FR)",
         "odds": "1.81",
+        "confidence": "78%"
+      },
+      {
+        "home": "Athletic Bilbao",
+        "away": "Real Betis",
+        "date": "2026-12-21T20:01:00Z",
+        "pick": "Athletic Bilbao",
+        "market": "Match Winner",
+        "bookmaker": "Winamax (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Famalicão",
+        "away": "FC Porto",
+        "date": "2026-12-21T20:45:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.73",
         "confidence": "78%"
       }
     ]
