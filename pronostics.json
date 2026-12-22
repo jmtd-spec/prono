@@ -1,77 +1,15 @@
 {
-  "generated_at": "2026-12-21T20:03:58.002092+00:00",
+  "generated_at": "2026-12-22T17:51:04.730538+00:00",
   "products": {
     "single": [
-      {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "date": "2026-12-21T20:00:00Z",
-        "pick": "Chelsea",
-        "market": "Match Winner",
-        "bookmaker": "PMU (FR)",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Athletic Bilbao",
-        "away": "Real Betis",
-        "date": "2026-12-21T20:01:00Z",
-        "pick": "Athletic Bilbao",
-        "market": "Match Winner",
-        "bookmaker": "Winamax (FR)",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Famalicão",
-        "away": "FC Porto",
-        "date": "2026-12-21T20:45:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.73",
-        "confidence": "78%"
-      }
-    ],
-    "premium": [
-      {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "date": "2026-12-21T20:00:00Z",
-        "pick": "Chelsea",
-        "market": "Match Winner",
-        "bookmaker": "PMU (FR)",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Athletic Bilbao",
-        "away": "Real Betis",
-        "date": "2026-12-21T20:01:00Z",
-        "pick": "Athletic Bilbao",
-        "market": "Match Winner",
-        "bookmaker": "Winamax (FR)",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Famalicão",
-        "away": "FC Porto",
-        "date": "2026-12-21T20:45:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.73",
-        "confidence": "78%"
-      },
       {
         "home": "Braga",
         "away": "Académico de Viseu",
         "date": "2026-12-22T18:45:00Z",
-        "pick": "Under 2.75",
+        "pick": "Over 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.87",
+        "bookmaker": "Coolbet",
+        "odds": "1.82",
         "confidence": "78%"
       },
       {
@@ -80,40 +18,52 @@
         "date": "2026-12-22T20:45:00Z",
         "pick": "Over 3.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
-        "odds": "1.80",
+        "bookmaker": "Marathon Bet",
+        "odds": "1.82",
+        "confidence": "78%"
+      }
+    ],
+    "premium": [
+      {
+        "home": "Braga",
+        "away": "Académico de Viseu",
+        "date": "2026-12-22T18:45:00Z",
+        "pick": "Over 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.82",
+        "confidence": "78%"
+      },
+      {
+        "home": "Sporting Lisbon",
+        "away": "Estoril",
+        "date": "2026-12-22T20:45:00Z",
+        "pick": "Over 3.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Marathon Bet",
+        "odds": "1.82",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "date": "2026-12-21T20:00:00Z",
-        "pick": "Chelsea",
-        "market": "Match Winner",
-        "bookmaker": "PMU (FR)",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "Athletic Bilbao",
-        "away": "Real Betis",
-        "date": "2026-12-21T20:01:00Z",
-        "pick": "Athletic Bilbao",
-        "market": "Match Winner",
-        "bookmaker": "Winamax (FR)",
-        "odds": "1.80",
-        "confidence": "78%"
-      },
-      {
-        "home": "Famalicão",
-        "away": "FC Porto",
-        "date": "2026-12-21T20:45:00Z",
-        "pick": "Under 3.0",
+        "home": "Braga",
+        "away": "Académico de Viseu",
+        "date": "2026-12-22T18:45:00Z",
+        "pick": "Over 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "Coolbet",
-        "odds": "1.73",
+        "odds": "1.82",
+        "confidence": "78%"
+      },
+      {
+        "home": "Sporting Lisbon",
+        "away": "Estoril",
+        "date": "2026-12-22T20:45:00Z",
+        "pick": "Over 3.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Marathon Bet",
+        "odds": "1.82",
         "confidence": "78%"
       }
     ]
