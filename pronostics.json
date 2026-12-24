@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-23T17:44:28.792049+00:00",
+  "generated_at": "2026-12-24T17:33:40.892989+00:00",
   "products": {
-    "single": [],
-    "premium": [],
-    "vip": []
+    "single": [
+      {
+        "home": "Aston Villa",
+        "away": "Leeds United",
+        "date": "2026-12-26T12:30:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Tipico",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Tottenham Hotspur",
+        "away": "Bournemouth",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Ipswich Town",
+        "away": "Brentford",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.83",
+        "confidence": "78%"
+      }
+    ],
+    "premium": [
+      {
+        "home": "Aston Villa",
+        "away": "Leeds United",
+        "date": "2026-12-26T12:30:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Tipico",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Tottenham Hotspur",
+        "away": "Bournemouth",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Ipswich Town",
+        "away": "Brentford",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.83",
+        "confidence": "78%"
+      },
+      {
+        "home": "Fulham",
+        "away": "Brighton and Hove Albion",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Brighton and Hove Albion",
+        "market": "Match Winner",
+        "bookmaker": "Unibet (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Everton",
+        "away": "Sunderland",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Everton",
+        "market": "Match Winner",
+        "bookmaker": "Tipico",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Bolton Wanderers",
+        "away": "Burnley",
+        "date": "2026-12-26T12:30:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
+        "odds": "1.80",
+        "confidence": "78%"
+      }
+    ],
+    "vip": [
+      {
+        "home": "Aston Villa",
+        "away": "Leeds United",
+        "date": "2026-12-26T12:30:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Tipico",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Tottenham Hotspur",
+        "away": "Bournemouth",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "LeoVegas (SE)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Ipswich Town",
+        "away": "Brentford",
+        "date": "2026-12-26T15:00:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.83",
+        "confidence": "78%"
+      }
+    ]
   },
   "vip_membership": {
     "monthly_unlocks": 12,
