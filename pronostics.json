@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:33:40.892989+00:00",
+  "generated_at": "2026-12-25T17:29:43.259114+00:00",
   "products": {
     "single": [
       {
@@ -8,7 +8,7 @@
         "date": "2026-12-26T12:30:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "Betsson",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -40,7 +40,7 @@
         "date": "2026-12-26T12:30:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "Betsson",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -70,7 +70,7 @@
         "date": "2026-12-26T15:00:00Z",
         "pick": "Brighton and Hove Albion",
         "market": "Match Winner",
-        "bookmaker": "Unibet (FR)",
+        "bookmaker": "Winamax (FR)",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -80,18 +80,18 @@
         "date": "2026-12-26T15:00:00Z",
         "pick": "Everton",
         "market": "Match Winner",
-        "bookmaker": "Tipico",
+        "bookmaker": "Unibet (FR)",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Bolton Wanderers",
-        "away": "Burnley",
-        "date": "2026-12-26T12:30:00Z",
-        "pick": "Under 3.0",
+        "home": "Hull City",
+        "away": "Liverpool",
+        "date": "2026-12-26T17:30:00Z",
+        "pick": "Over 3.0",
         "market": "Goals Over/Under",
-        "bookmaker": "Coolbet",
-        "odds": "1.80",
+        "bookmaker": "Pinnacle",
+        "odds": "1.87",
         "confidence": "78%"
       }
     ],
@@ -102,7 +102,7 @@
         "date": "2026-12-26T12:30:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "Betsson",
         "odds": "1.80",
         "confidence": "78%"
       },
