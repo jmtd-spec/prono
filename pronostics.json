@@ -1,43 +1,63 @@
 {
-  "generated_at": "2026-12-27T17:16:41.536323+00:00",
+  "generated_at": "2026-12-28T21:22:12.952900+00:00",
   "products": {
     "single": [
       {
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "date": "2026-12-27T19:00:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.88",
-        "confidence": "78%"
-      },
-      {
-        "home": "CS Maritimo",
-        "away": "Braga",
-        "date": "2026-12-28T18:00:00Z",
+        "home": "Tottenham Hotspur",
+        "away": "Brighton and Hove Albion",
+        "date": "2026-12-29T19:30:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "Unibet (NL)",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Gil Vicente",
-        "away": "Arouca",
-        "date": "2026-12-28T18:45:00Z",
-        "pick": "Over 2.25",
+        "home": "Hull City",
+        "away": "Leeds United",
+        "date": "2026-12-29T19:30:00Z",
+        "pick": "Leeds United",
+        "market": "Match Winner",
+        "bookmaker": "Winamax (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Everton",
+        "away": "Manchester City",
+        "date": "2026-12-29T20:15:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.81",
+        "odds": "1.88",
         "confidence": "78%"
       }
     ],
     "premium": [
       {
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "date": "2026-12-27T19:00:00Z",
+        "home": "Tottenham Hotspur",
+        "away": "Brighton and Hove Albion",
+        "date": "2026-12-29T19:30:00Z",
+        "pick": "Over 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "Unibet (NL)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Hull City",
+        "away": "Leeds United",
+        "date": "2026-12-29T19:30:00Z",
+        "pick": "Leeds United",
+        "market": "Match Winner",
+        "bookmaker": "Winamax (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Everton",
+        "away": "Manchester City",
+        "date": "2026-12-29T20:15:00Z",
         "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
@@ -45,65 +65,65 @@
         "confidence": "78%"
       },
       {
-        "home": "CS Maritimo",
-        "away": "Braga",
-        "date": "2026-12-28T18:00:00Z",
+        "home": "Fulham",
+        "away": "Arsenal",
+        "date": "2026-12-30T19:30:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "1xBet",
+        "odds": "1.78",
+        "confidence": "78%"
+      },
+      {
+        "home": "Crystal Palace",
+        "away": "Bournemouth",
+        "date": "2026-12-30T19:30:00Z",
+        "pick": "Under 3.0",
+        "market": "Goals Over/Under",
+        "bookmaker": "Coolbet",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Gil Vicente",
-        "away": "Arouca",
-        "date": "2026-12-28T18:45:00Z",
-        "pick": "Over 2.25",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.81",
-        "confidence": "78%"
-      },
-      {
-        "home": "FC Porto",
-        "away": "Nacional",
-        "date": "2026-12-28T20:45:00Z",
-        "pick": "Under 3.5",
-        "market": "Goals Over/Under",
-        "bookmaker": "LeoVegas (SE)",
-        "odds": "1.81",
+        "home": "Coventry City",
+        "away": "Brentford",
+        "date": "2026-12-30T19:30:00Z",
+        "pick": "Brentford",
+        "market": "Match Winner",
+        "bookmaker": "Marathon Bet",
+        "odds": "1.80",
         "confidence": "78%"
       }
     ],
     "vip": [
       {
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "date": "2026-12-27T19:00:00Z",
-        "pick": "Under 3.0",
-        "market": "Goals Over/Under",
-        "bookmaker": "BetOnline.ag",
-        "odds": "1.88",
-        "confidence": "78%"
-      },
-      {
-        "home": "CS Maritimo",
-        "away": "Braga",
-        "date": "2026-12-28T18:00:00Z",
+        "home": "Tottenham Hotspur",
+        "away": "Brighton and Hove Albion",
+        "date": "2026-12-29T19:30:00Z",
         "pick": "Over 2.5",
         "market": "Goals Over/Under",
-        "bookmaker": "Tipico",
+        "bookmaker": "Unibet (NL)",
         "odds": "1.80",
         "confidence": "78%"
       },
       {
-        "home": "Gil Vicente",
-        "away": "Arouca",
-        "date": "2026-12-28T18:45:00Z",
-        "pick": "Over 2.25",
+        "home": "Hull City",
+        "away": "Leeds United",
+        "date": "2026-12-29T19:30:00Z",
+        "pick": "Leeds United",
+        "market": "Match Winner",
+        "bookmaker": "Winamax (FR)",
+        "odds": "1.80",
+        "confidence": "78%"
+      },
+      {
+        "home": "Everton",
+        "away": "Manchester City",
+        "date": "2026-12-29T20:15:00Z",
+        "pick": "Under 3.0",
         "market": "Goals Over/Under",
         "bookmaker": "BetOnline.ag",
-        "odds": "1.81",
+        "odds": "1.88",
         "confidence": "78%"
       }
     ]
