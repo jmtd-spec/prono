@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:25:38.673156+00:00",
+  "generated_at": "2027-01-01T18:44:11.708947+00:00",
   "products": {
     "single": [
       {
@@ -8,7 +8,7 @@
         "date": "2027-01-01T20:00:00Z",
         "pick": "Leeds United",
         "market": "Match Winner",
-        "bookmaker": "Everygame",
+        "bookmaker": "Tipico",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -18,7 +18,7 @@
         "date": "2027-01-02T12:30:00Z",
         "pick": "Brighton and Hove Albion",
         "market": "Match Winner",
-        "bookmaker": "William Hill",
+        "bookmaker": "Pinnacle",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -40,7 +40,7 @@
         "date": "2027-01-01T20:00:00Z",
         "pick": "Leeds United",
         "market": "Match Winner",
-        "bookmaker": "Everygame",
+        "bookmaker": "Tipico",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -50,7 +50,7 @@
         "date": "2027-01-02T12:30:00Z",
         "pick": "Brighton and Hove Albion",
         "market": "Match Winner",
-        "bookmaker": "William Hill",
+        "bookmaker": "Pinnacle",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -68,10 +68,10 @@
         "home": "Brentford",
         "away": "Crystal Palace",
         "date": "2027-01-02T15:00:00Z",
-        "pick": "Over 3.0",
+        "pick": "Over 2.75",
         "market": "Goals Over/Under",
-        "bookmaker": "BetAnything",
-        "odds": "1.87",
+        "bookmaker": "BetOnline.ag",
+        "odds": "1.74",
         "confidence": "78%"
       },
       {
@@ -80,17 +80,17 @@
         "date": "2027-01-02T15:00:00Z",
         "pick": "Over 3.5",
         "market": "Goals Over/Under",
-        "bookmaker": "LeoVegas (SE)",
-        "odds": "1.80",
+        "bookmaker": "Unibet (NL)",
+        "odds": "1.79",
         "confidence": "78%"
       },
       {
         "home": "Nottingham Forest",
         "away": "Fulham",
         "date": "2027-01-02T15:00:00Z",
-        "pick": "Nottingham Forest",
-        "market": "Match Winner",
-        "bookmaker": "Everygame",
+        "pick": "Under 2.5",
+        "market": "Goals Over/Under",
+        "bookmaker": "LeoVegas (SE)",
         "odds": "1.80",
         "confidence": "78%"
       }
@@ -102,7 +102,7 @@
         "date": "2027-01-01T20:00:00Z",
         "pick": "Leeds United",
         "market": "Match Winner",
-        "bookmaker": "Everygame",
+        "bookmaker": "Tipico",
         "odds": "1.80",
         "confidence": "78%"
       },
@@ -112,7 +112,7 @@
         "date": "2027-01-02T12:30:00Z",
         "pick": "Brighton and Hove Albion",
         "market": "Match Winner",
-        "bookmaker": "William Hill",
+        "bookmaker": "Pinnacle",
         "odds": "1.80",
         "confidence": "78%"
       },
